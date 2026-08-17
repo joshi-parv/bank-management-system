@@ -266,9 +266,9 @@ public class BankManagementSystem {
 
     public static void main(String[] args) throws Exception {
 
-        String url = "jdbc:mysql://localhost:3306/BankSystem";
+        String url = "jdbc:mysql://localhost:3306/Databasename";
         String username = "root";
-        String pass = "Schoolap69";
+        String pass = "Databasepassword";
         try (Connection con = DriverManager.getConnection(url, username, pass)) {
             boolean choicebool = true;
             while (choicebool) {
